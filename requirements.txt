@@ -1,0 +1,13 @@
+# backend/requirements.txt (unpinned — safer for new environments)
+fastapi
+uvicorn
+python-multipart
+pydantic
+groq
+cohere
+chromadb
+crewai
+pypdf2
+python-dotenv
+requests
+httpx
